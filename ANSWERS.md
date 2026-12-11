@@ -1,4 +1,4 @@
-# Part Assignment 6 – Answer Sheet (Q2–Q17)
+# Part Assignment 6 – Answer Sheet (Q2 – Q17)
 
 
 ---
