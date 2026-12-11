@@ -1,7 +1,5 @@
-# Part Assignment 6 – Answer Sheet (Q2–Q17)
+# Part Assignment 6 – Answer Sheet (Q2 – Q17)
 
-**Course:** Playwright Automation & AI Engineering – Module 5
-**Student:** Udayakumar C
 
 ---
 
